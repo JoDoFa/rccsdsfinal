@@ -22,7 +22,7 @@ export default function Login({ onLogin }) {
     <div className="login-page" role="main" aria-label="Login page">
       <div className="login-card" role="form" aria-labelledby="login-title">
         <div className="login-left">
-          <img src="/Rcc Logo.png" alt="RCC Student Discipline System logo" className="login-logo" />
+          <img src="/RCCLOGO.png" alt="RCC Student Discipline System logo" className="login-logo" />
           <div className="login-title-block">
             <h1 className="login-title">STUDENT</h1>
             <h1 className="login-title">DISCIPLINE</h1>

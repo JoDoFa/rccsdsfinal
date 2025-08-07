@@ -1,0 +1,131 @@
+.incident-container {
+  padding: 24px;
+  background-color: #f4f0ea;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.incident-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #5d3c16;
+}
+
+.incident-header strong {
+  font-weight: bold;
+}
+
+.osa-account {
+  font-size: 14px;
+  background-color: #dec7a0;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.form-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.form-row input,
+.form-row select {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.btn {
+  padding: 10px;
+  background-color: #7c522b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #5f3f22;
+}
+
+.btn.outline {
+  background: white;
+  color: #7c522b;
+  border: 1px solid #7c522b;
+}
+
+.btn.small {
+  font-size: 13px;
+  padding: 8px 10px;
+  margin-left: 6px;
+}
+
+.btn.icon-only {
+  background: none;
+  color: #7c522b;
+  font-size: 16px;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  min-width: 200px;
+  font-size: 14px;
+}
+
+.incident-table {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.incident-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.incident-table th,
+.incident-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.incident-table th {
+  background: #5D3C16;
+  color: white;
+}
+
+.download-template {
+  margin-top: 12px;
+  text-align: right;
+}

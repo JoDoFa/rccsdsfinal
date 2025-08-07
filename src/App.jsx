@@ -15,6 +15,7 @@ import SectionPage from "./pages/SectionPage";
 import StrandPage from "./pages/StrandPage";
 import UserPage from "./pages/UserPage";
 import ReportPage from "./pages/ReportPage";
+import IncidentPage from "./pages/IncidentPage"; // ✅ New import
 
 import "./App.css";
 
@@ -53,6 +54,8 @@ function App() {
               <Route path="/strand" element={<StrandPage />} />
               <Route path="/user" element={<UserPage />} />
               <Route path="/report" element={<ReportPage />} />
+
+              <Route path="/incident" element={<IncidentPage />} /> {/* ✅ Added route */}
 
               <Route path="*" element={<h2>Page not found</h2>} />
             </Routes>

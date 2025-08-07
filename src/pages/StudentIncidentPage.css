@@ -1,169 +1,145 @@
-/* Main layout */
-.page-container {
-  display: flex;
-  height: 100vh;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #f4f0ea;
-}
-
-/* Sidebar */
-.sidebar {
-  width: 240px;
-  background-color: #4e2e1c;
-  color: white;
-  display: flex;
-  flex-direction: column;
-}
-
-.sidebar-header {
-  padding: 20px;
-  font-weight: bold;
-  border-bottom: 1px solid #674534;
-  font-size: 16px;
-}
-
-.sidebar-nav {
-  flex: 1;
-}
-
-.sidebar-nav div {
-  padding: 14px 20px;
-  cursor: pointer;
-}
-
-.sidebar-nav div:hover,
-.sidebar-nav .active {
-  background-color: #6b4b3a;
-}
-
-/* Main content */
-.main-content {
-  flex: 1;
+/* Container */
+.student-container {
   padding: 24px;
-  display: flex;
-  flex-direction: column;
+  background-color: #f4f0ea;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
   position: relative;
 }
 
-/* Header */
-.main-header {
+/* Header with OSA */
+.student-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
-.main-header h1 {
-  font-size: 24px;
-  font-weight: bold;
-  color: #3c2f2f;
+.page-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
 }
 
-.user-role {
+.osa-account {
+  font-size: 14px;
   font-weight: 600;
   color: #3c2f2f;
 }
 
-/* Toolbar */
-.toolbar {
+/* Top Control Buttons */
+.top-controls {
   display: flex;
-  gap: 10px;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 16px;
+  flex-wrap: wrap;
 }
 
-.toolbar input[type="text"] {
-  padding: 8px 12px;
-  border: 1px solid #ccc;
-  width: 250px;
-  border-radius: 4px;
-}
-
-/* Buttons */
-.button {
-  background-color: #7c522b;
-  color: white;
-  padding: 8px 16px;
-  border-radius: 4px;
-  border: none;
-  cursor: pointer;
+.search-input {
+  padding: 10px 14px;
+  border: 2px solid #c5b6a4;
+  border-radius: 6px;
   font-size: 14px;
+  width: 260px;
+}
+
+/* Button Styles */
+.btn {
   display: flex;
   align-items: center;
   gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  transition: background-color 0.2s ease;
 }
 
-.button:hover {
+.brown {
+  background-color: #7c522b;
+  color: white;
+}
+
+.brown:hover {
   background-color: #5f3f22;
 }
 
-/* Table */
-.table-container {
-  border: 1px solid #ccc;
+.icon-only {
+  padding: 9px 12px;
+}
+
+.small {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.outline {
   background-color: white;
-  border-radius: 4px;
-  overflow: hidden;
+  border: 1px solid #4e2e1c;
+  color: #4e2e1c;
+}
+
+.outline:hover {
+  background-color: #e6dcd0;
+}
+
+/* Table */
+.table-wrapper {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: auto;
 }
 
 .student-table {
   width: 100%;
   border-collapse: collapse;
   table-layout: fixed;
+  font-size: 14px;
 }
 
 .student-table th,
 .student-table td {
-  border: 1px solid #ddd;
-  padding: 12px;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
   text-align: left;
+  word-wrap: break-word;
 }
 
 .student-table th {
-  background-color: #f3e8dd;
+  background-color: #5D3C16;
+  color: #ffffff;
   font-weight: 600;
 }
 
-.student-table td button {
-  padding: 6px 12px;
-  font-size: 13px;
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  background-color: #7c522b;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-.student-table td button:hover {
-  background-color: #5f3f22;
-}
-
-/* Empty rows */
-.student-table tr:not(:first-child):nth-child(n+2) td {
-  height: 40px;
-}
-
-/* Download template */
+/* Download button at bottom right */
 .download-template {
   position: absolute;
   bottom: 16px;
-  right: 24px;
+  right: 20px;
 }
 
-.download-template button {
-  border: 1px solid #4e2e1c;
-  background: none;
-  color: #4e2e1c;
-  padding: 8px 14px;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  cursor: pointer;
-  font-size: 14px;
-}
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .top-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 
-.download-template button:hover {
-  background-color: #e6dcd0;
+  .search-input {
+    width: 100%;
+  }
+
+  .student-table {
+    font-size: 13px;
+  }
+
+  .download-template {
+    position: static;
+    margin-top: 24px;
+  }
 }

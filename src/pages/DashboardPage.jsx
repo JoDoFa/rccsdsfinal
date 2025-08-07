@@ -5,9 +5,13 @@ function DashboardPage() {
   return (
     <div className="dashboard-container">
       {/* Header */}
-      <div className="dashboard-header">
-        <h1>Dashboard</h1>
-        <div className="user-info">OSA ▾</div>
+      <div className="dashboard-header-bar">
+        <h1 className="dashboard-title">Dashboard</h1>
+        <div className="user-account">
+          <img src="/rcclogo.png" alt="RCC Logo" className="account-logo" />
+          <span className="account-name">OSA</span>
+          <span className="dropdown-icon">▾</span>
+        </div>
       </div>
 
       {/* Content */}
